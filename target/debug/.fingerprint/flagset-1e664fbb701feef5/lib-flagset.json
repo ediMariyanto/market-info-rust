@@ -1,0 +1,1 @@
+{"rustc":9783247635632824192,"features":"[]","declared_features":"[\"serde\", \"std\"]","target":12854982961898152628,"profile":5347358027863023418,"path":17196284183465857493,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug/.fingerprint/flagset-1e664fbb701feef5/dep-lib-flagset","checksum":false}}],"rustflags":[],"config":2069994364910194474,"compile_kind":0}
